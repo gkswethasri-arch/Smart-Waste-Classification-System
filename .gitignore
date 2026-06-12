@@ -1,0 +1,9 @@
+venv/
+original/
+*.keras
+__pycache__/
+GarbageDataset/
+venv/
+*.keras
+__pycache__/
+.ipynb_checkpoints/
